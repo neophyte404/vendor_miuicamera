@@ -1,2 +1,2 @@
 # ANXCamera
-- Add this in **device.mk**: $(call inherit-product, packages/apps/ANXCamera/config.mk)
+- Add this in **device.mk**: $(call inherit-product, vendor/miuicamera/config.mk)
